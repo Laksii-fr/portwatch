@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PortWatch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header data-tauri-drag-region>
+    <input id="search" type="search" placeholder="Find a port or project" aria-label="Find a port or project" autocomplete="off" spellcheck="false" autofocus>
+    <nav>
+      <button id="minimize" aria-label="Minimize"><svg viewBox="0 0 10 10"><path d="M0 5h10"/></svg></button>
+      <button id="quit" aria-label="Close PortWatch"><svg viewBox="0 0 10 10"><path d="M0 0l10 10M10 0L0 10"/></svg></button>
+    </nav>
+  </header>
+  <main id="list"></main>
+  <p id="message" role="status" hidden></p>
+  <script src="main.js"></script>
+</body>
+</html>

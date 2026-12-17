@@ -1,0 +1,14 @@
+{
+  "name": "portwatch",
+  "private": true,
+  "version": "0.1.0",
+  "description": "See what is running on your ports and close it with a click.",
+  "scripts": {
+    "dev": "tauri dev",
+    "build": "tauri build",
+    "test": "cargo test --manifest-path src-tauri/Cargo.toml"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.1"
+  }
+}
